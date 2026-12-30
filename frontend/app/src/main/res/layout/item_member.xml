@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingHorizontal="12dp"
+    android:paddingVertical="12dp"
+    android:background="@color/cr_negro_tarjeta"
+    android:layout_marginBottom="1dp">
+
+    <!-- Posición -->
+    <TextView
+        android:id="@+id/textViewRank"
+        android:layout_width="25dp"
+        android:layout_height="wrap_content"
+        android:text="1"
+        android:textColor="@color/cr_gris_texto"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <!-- Nombre y Rol -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="3"
+        android:orientation="vertical">
+        <TextView
+            android:id="@+id/textViewName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nombre"
+            android:textColor="@color/white"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:ellipsize="end"
+            android:maxLines="1" />
+        <TextView
+            android:id="@+id/textViewRole"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Líder"
+            android:textColor="@color/cr_gris_texto"
+            android:textSize="10sp" />
+    </LinearLayout>
+
+    <!-- Copas -->
+    <TextView
+        android:id="@+id/textViewTrophies"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.2"
+        android:text="14000"
+        android:textAlignment="center"
+        android:textColor="@color/cr_gold"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <!-- Winrate -->
+    <TextView
+        android:id="@+id/textViewWinrate"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="58%"
+        android:textAlignment="center"
+        android:textColor="@color/cr_win_green"
+        android:textSize="12sp" />
+
+    <!-- Puntos de Guerra -->
+    <TextView
+        android:id="@+id/textViewWar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.5"
+        android:text="3200"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+
+    <!-- Liga -->
+    <TextView
+        android:id="@+id/textViewLeague"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2.2"
+        android:text="Definitivos"
+        android:textAlignment="viewEnd"
+        android:textColor="@color/cr_rojo_neon"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+
+</LinearLayout>
