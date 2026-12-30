@@ -5,7 +5,7 @@ import retrofit2.converter.gson.GsonConverterFactory
 import retrofit2.converter.scalars.ScalarsConverterFactory
 
 object RetrofitInstance {
-    private const val BASE_URL = "https://api.clashroyale.com/v1/"
+    private const val BASE_URL = "https://royaleapi-7t3w.onrender.com/v1/"
 
     val api: ClashRoyaleApi by lazy {
         Retrofit.Builder()
